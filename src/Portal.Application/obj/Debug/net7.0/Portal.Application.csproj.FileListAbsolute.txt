@@ -1,0 +1,15 @@
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/bin/Debug/net7.0/Portal.Application.deps.json
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/bin/Debug/net7.0/Portal.Application.dll
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/bin/Debug/net7.0/Portal.Application.pdb
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/bin/Debug/net7.0/Portal.Domain.dll
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/bin/Debug/net7.0/Portal.Domain.pdb
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/Portal.Application.csproj.AssemblyReference.cache
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/Portal.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/Portal.Application.AssemblyInfoInputs.cache
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/Portal.Application.AssemblyInfo.cs
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/Portal.Application.csproj.CoreCompileInputs.cache
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/Portal.Application.csproj.CopyComplete
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/Portal.Application.dll
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/refint/Portal.Application.dll
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/Portal.Application.pdb
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Application/obj/Debug/net7.0/ref/Portal.Application.dll

@@ -1,0 +1,12 @@
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/bin/Debug/net7.0/Portal.Domain.deps.json
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/bin/Debug/net7.0/Portal.Domain.dll
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/bin/Debug/net7.0/Portal.Domain.pdb
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/Portal.Domain.csproj.AssemblyReference.cache
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/Portal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/Portal.Domain.AssemblyInfoInputs.cache
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/Portal.Domain.AssemblyInfo.cs
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/Portal.Domain.csproj.CoreCompileInputs.cache
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/Portal.Domain.dll
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/refint/Portal.Domain.dll
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/Portal.Domain.pdb
+/Users/ang3ll/Documents/app/Portal/backend/src/Portal.Domain/obj/Debug/net7.0/ref/Portal.Domain.dll
